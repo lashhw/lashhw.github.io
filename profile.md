@@ -254,4 +254,4 @@ Built a web tool that lets Taiwanese high school students look up which entrance
 
 ## Misc
 
-Away from work, I listen mostly to classical music, especially chamber music and orchestral works from the Romantics through the early twentieth century. I'm also drawn to exploring the fundamental nature of things, from the inner workings of computers to questions about intelligence, consciousness, and the meaning of life.
+Away from work, I listen mostly to classical music, especially chamber music and orchestral works from the Romantics through the early twentieth century. I'm also drawn to exploring the fundamental nature of things, from the inner workings of computers to questions about intelligence, consciousness, and philosophical perspectives on life.
