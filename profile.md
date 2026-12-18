@@ -37,12 +37,13 @@ Listed in reverse chronological order.
 
 **Authors:** Chia-Yin Liu; Hashan Roshantha Mendis; Yen-Chieh Huang; Yi-Jung Chen; Pi-Cheng Hsiu
 
-**Venue:** To appear in IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD)
+**Venue:** IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD)
 
 **Year:** 2026
 
 **Abstract:** Bringing modern intelligence to tiny devices is challenging because severe on-chip memory limits fundamentally constrain the multi-branch architectures prevalent in modern neural networks. Tensor splitting is a common technique to reduce peak memory usage. However, existing splitting strategies designed for single-branch networks fail to effectively reduce memory from retained tensors in multi-branch networks, where operator scheduling dominates the peak and splitting effectiveness varies widely across architectures. We present DupNAS, a framework that jointly optimizes neural architecture and multi-branch tensor splitting to enable higher-accuracy architectures under tighter memory constraints. In multi-branch networks, combinatorial operator schedules induce a vast splitting configuration space, making direct integration with neural architecture search intractable. DupNAS addresses this challenge by aggressively shrinking the configuration space without sacrificing peak memory optimality, while incrementally exploring configurations that resolve memory bottlenecks. We evaluate DupNAS across diverse vision models and memory constraints, as well as deploy the resulting networks on STM32 microcontrollers. By substantially reducing peak memory, DupNAS improves accuracy by 5 percentage points on average over existing splitting strategies at comparable optimization time, while achieving superior on-device accuracy-latency trade-offs.
 
+- [Paper](https://doi.org/10.1109/TCAD.2026.3728266)
 - [Video](https://youtu.be/o5U5cnoETkI)
 - [Code](https://github.com/EMCLab-Sinica/DupNAS-AE)
 
@@ -86,6 +87,7 @@ Built the deployment and benchmarking toolchain for our TCAD 2026 paper on DupNA
 
 **Related publication:** Splitting Bottlenecks: Memory-Aware Neural Architecture Search for Multi-Branch TinyML
 
+- [Paper](https://doi.org/10.1109/TCAD.2026.3728266)
 - [Code](https://github.com/EMCLab-Sinica/DupNAS-AE)
 
 ### Linux Kernel Programming: Syscall Interception and Page-Table Manipulation
